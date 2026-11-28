@@ -19,7 +19,7 @@ const groq = new Groq({
 app.get("/", (req, res) => {
   res.json({
     status: "ORACLE Backend Running ✅",
-    engine: "Groq (Free) — llama-3.3-70b-versatile",
+    engine: "Groq (Free) — openai/gpt-oss-120b",
     version: "1.0.0",
   });
 });
@@ -38,7 +38,7 @@ app.post("/api/chat", async (req, res) => {
 
   try {
     const response = await groq.chat.completions.create({
-      model: "llama-3.3-70b-versatile", // Best free model on Groq
+      model: "openai/gpt-oss-120b", // Best free model on Groq
       max_tokens: 300,
       temperature: 0.7,
       messages: [
@@ -65,6 +65,6 @@ Keep answers under 4 sentences unless the topic genuinely needs more detail.`,
 
 app.listen(PORT, () => {
   console.log(`\n🔮 ORACLE Backend (Groq FREE) running at http://localhost:${PORT}`);
-  console.log(`   Model: llama-3.3-70b-versatile`);
+  console.log(`   Model: openai/gpt-oss-120b`);
   console.log(`   Free limit: 14,400 requests/day\n`);
 });

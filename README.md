@@ -41,7 +41,7 @@ npm start
 You'll see:
 ```
 🔮 ORACLE Backend (Groq FREE) running at http://localhost:3001
-   Model: llama-3.3-70b-versatile
+   Model: openai/gpt-oss-120b
    Free limit: 14,400 requests/day
 ```
 
